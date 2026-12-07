@@ -39,6 +39,12 @@ If you keep a day-by-day register workbook (the "Yellow Book"), start here.
 
 Uploading the same workbook again later only proposes what is new — so when you fill the Yellow Book for more years, upload it again.
 
+**The "Category III" tab (new in v6).** The workbook's *Category III* tab holds several tables one under another. The app reads each table whose title line starts with an annexure code — **G-1 Publications**, **F-2 Talks delivered & papers presented** — into that annexure, and each row keeps its cell (*Category III, cell A5*) as a link. On the review page the sheet shows *Category III: G-1 4 rows, F-2 6 rows*. Anything else on that tab — the note at the top, *III(F) e-learning module candidates*, *NOT CLAIMABLE*, *Proof still needed* — is listed under **Notes — not imported** and never becomes a row; in particular no e-learning module (10 points) is ever made from the tab.
+
+What the tab leaves open is not guessed: a type that is not one of the app's (for example *book_chapter*) is read at the **lowest** tier and marked *To confirm*; a journal whose UGC-list status is *toconfirm* is counted at 10 and asks for the IQAC's answer; a joint paper (*co-author*) with no author count is **not counted** until you enter the number of authors on its card. A talk recorded in F-2 on a day that F-1 also carries gets a card so it is claimed once, in F-2 or in F-1.
+
+To download the same layout, go to **Bring in records → Upload files → Annexure templates → Category III on one tab** (*Blank stacked template* or *Current Category III rows*). If you upload the tab again, or upload it on its own as an individual annexure (**Option 2**, leaving *Work it out from the file*), nothing is doubled: the same rows are recognised, and an individual file replaces the Yellow Book's G-1 and F-2 rows only in the sessions it covers.
+
 ### The Skipped tab — what was set aside, and whether it matters
 
 Cells the app did not make a row of are not a dead list. Every one of them gets its own card, which answers four things:
@@ -108,6 +114,7 @@ Cards come in three groups:
 **Batch split over days** (new in v5.9) is about evaluation. The JDPI rate depends on the size of the **whole batch** you were given — UG 0.3 h per script for 50 scripts or fewer, 0.5 h above — not on how many you happened to mark on one day. When the same paper and exam appear on several days in one session, the days add up to more than 50 scripts, and none of those rows says how big the batch was, the app lists it. There is **one such card per session**, listing every batch it suspects. For each one you can write the batch size on just those rows — **★ One batch of 153** uses the days' total, or type the figure from the Statement of Marks — or say **they are separate batches** and leave them as counted. Nothing is changed until you press a button. The better fix is at the source: write **(batch 153)** beside the entry in the Yellow Book, and the card will not appear again.
 
 **Duplicate?** names every source that carries a copy — whether one upload repeated itself or two different uploads both hold the work — and says how many of the copies are actually being counted.
+- **Category III cards (v6)** — *Author count missing* (not counted until you give the number), *UGC list to confirm* (counted at the lower figure until the IQAC answers), *To confirm* (a reading the importer made, such as a type), and *Talk in F-2 and F-1?*.
 - **For your information** — rows replaced by an annexure file, the 75% cut-off, a committee with nothing recorded, an IQAC confirmation.
 
 Fixing a row clears its card. **Mark as checked** (or *Keep 5 h*, *Both are right*, *They're different — keep both*) puts a card away; it comes back by itself if its figures change. **Checked** at the top shows the cards you've put away, each with **Reopen**. Filter by session or by kind of card.
@@ -134,7 +141,7 @@ Open **Annexures** and any annexure. Rows are grouped by session; every change s
 
 ## Step 7 — Scores
 
-**Whole period** shows Category I in every session (hours → points per head, and whether each session clears), Category II added up over the period, **Category III** (publications, projects, guidance, awards, talks — scored on the points table and added up over the period, with the lecture cap, UGC-list and IQAC checks), Category II + III, and work that is counted once.
+**Whole period** shows Category I in every session (hours → points per head, and whether each session clears), Category II added up over the period, **Category III** (publications, projects, guidance, awards, talks — scored on the points table and added up over the period, with the lecture cap, UGC-list and IQAC checks), Category II + III, and work that is counted once. **II + III is a sum, so Category II alone can carry it past 90 while Category III is still 0** — the figure is shown, but it turns green only when Category III has met its own floor of 20 too; until then it is amber (*II+III clears on Category II alone — Category III floor 20 still unmet*) and the printed summary says the same. A last line, **Stage 1 → Stage 2 minimums**, is green only when Category I (every session, or the average, as you set), Category II, Category III and II + III all clear.
 
 Pick a **session** for its own page: **Category I** (each head as *"(a) Direct teaching · 117.25h ÷ 7.5 = 15.63 · cap 70 · floor 50 · short by …"* with the annexures behind it, and why the Yellow Book's TOTAL row differs), **Category II**, **Category III**, **Days** and **To check** for that session.
 
