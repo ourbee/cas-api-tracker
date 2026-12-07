@@ -76,7 +76,7 @@ Uploads made before this existed keep working — their *not imported* cells sti
 
 **An individual annexure replaces the Yellow Book** for one category where you have a fuller or more accurate record — an invigilation annexure, an evaluation list, an OIC duty list.
 
-1. **Upload files → Option 2**. Pick the annexure (e.g. *B-3 Invigilation*), or leave *Work it out from the file*. SP's Word formats, Excel/CSV tables and the app's **templates** (*Annexure templates* below the options, or **Excel template** on any annexure page) all work.
+1. **Upload files → Option 2**. Pick the annexure (e.g. *B-2 Exam conduct, Invigilation & OIC / JOIC work*), or leave *Work it out from the file*. SP's Word formats, Excel/CSV tables and the app's **templates** (*Annexure templates* below the options, or **Excel template** on any annexure page) all work.
 2. In the review, check each table's **Annexure** and **Columns**.
 3. Under **What this file overrides in the Yellow Book**, choose *Only the annexures in this file* or *The whole category*. Untick a session to add the file's rows alongside instead.
 
@@ -137,6 +137,12 @@ Open **Annexures** and any annexure. Rows are grouped by session; every change s
 - **Details** holds the **proof** (link or reference), status (pending / attached / verified), *Estimated*, **Don't count this row** (kept for the record, counted nowhere), a note, **Where the work was done** (on campus / off campus / online), and **Belongs in another annexure?** — move the row; its date, hours, proof and source stay, and later uploads send the same text to the new annexure.
 - **The day of the week** is shown with every date — *Wed 18 Aug 2021* in lists and tables, and above each date box as *DATE · WED* — so you can place a record at a glance. The assessment period and the session windows stay plain dates.
 - **Evaluation (B-4) has two numbers.** *Scripts* is what you marked on that date; *Batch (whole allotment)* is the size of the whole batch, from the Statement of Marks, when you marked it over several days. The rate follows the batch, and the row's hours say which it used — *5 scripts × 0.5 h (UG, batch 153 > 50)*. Leave *Batch* empty when the row is the whole batch. In the Yellow Book, write it as **(batch 153)** anywhere in the entry, e.g. *ENGA Paper 6\*5 scripts [TH evaluated] (batch 153)*; in an annexure file, use the *Batch* column; in an Evidence Ledger, put *(batch 153)* in Details.
+- **Quizzes (C-3) count 3 h each** by default; a time written on the line, e.g. `[C-3; 3 h]` in the Yellow Book, wins over any default. Change the 3 in Home → Setup → Hour rules (*Quiz — hours per quiz*). Other e-content, videos and presentations keep 5 h.
+- **Invigilation is part of B-2** (it was Annexure B-3): *Exam conduct, Invigilation & OIC / JOIC work*, with the role *Invigilation* — it still counts hour for hour from the time written on the row. Old backups, files and tags that say B-3 are carried over as B-2 rows with that role. The Yellow Book's invigilation-hours column (T) is read as B-2 invigilation too; if the same day also has an invigilation line elsewhere, the column's hours count once and the line is set aside with that reason.
+- **Videos (C-2) and e-content (C-3) have a Link column.** A YouTube address written in a line (`… youtu.be/rc7sO2Q5NjQ`) goes to *Link*, not into the title, and prints in the Link column of Annexure C-2.
+- **The title column is *Title/Particulars*** on screen, in templates, exports and print.
+- **The class log (A-1) prints one row per class day** — consecutive days are never joined into a date range.
+- **“Examiner's meet / meeting” lines are exam meetings (B-7)**, not D-2 meetings.
 - **Hour rules** are in Home → Setup.
 
 ## Step 7 — Scores
